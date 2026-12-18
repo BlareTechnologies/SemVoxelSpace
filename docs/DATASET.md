@@ -25,7 +25,7 @@ as opaque identifiers. Some IDs contain `19700101`; they are identifiers, not
 reliable acquisition dates.
 
 No user-account records, authentication data, local absolute paths, API keys or
-harvest request URLs are needed by the public runtime. The release does not
+data request URLs are needed by the public runtime. The release does not
 include the original labeler workspace JSON or source meshes. It includes the
 original orthorender **only for each selected sample tile**.
 

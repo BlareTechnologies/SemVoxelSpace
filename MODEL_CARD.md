@@ -71,7 +71,7 @@ changing the source domain or omitting a required mask changes the task.
 
 The release uses frozen numeric model/VLM/OSM masks and does not package or call
 the original SegFormer or image-generation service. It provides model inference
-and evaluation, not scene harvesting, interactive annotation or a training CLI.
+and evaluation, not scene acquisition, interactive annotation or a training CLI.
 
 The author-owned model weights and human annotations are licensed under
 [CC BY 4.0](LICENSE-MODEL.md). See [LICENSING.md](LICENSING.md) for the licensing
