@@ -11,6 +11,7 @@ import torch
 from .data import load_tile, metrics_from_confusion
 from .inference import load_model, predict, write_ply, write_prediction
 from .release import verified_sample_files
+from .vlm_masks import verify_vlm_masks
 
 COLORS = [[0, 0, 0], [220, 20, 60], [255, 215, 0], [30, 144, 255],
           [160, 82, 45], [34, 139, 34], [124, 252, 0], [176, 196, 222]]
@@ -44,7 +45,8 @@ def verify(root: Path) -> dict:
             "verified_payload_files": len(files), "scope": manifest["scope"],
             "city_counts": {city: sum(r["city"] == city for r in manifest["tiles"])
                             for city in sorted({r["city"] for r in manifest["tiles"]})},
-            "split_counts": {name: len(ids) for name, ids in splits.items()}}
+            "split_counts": {name: len(ids) for name, ids in splits.items()},
+            "vlm_masks": verify_vlm_masks(root)}
 
 
 def main() -> None:

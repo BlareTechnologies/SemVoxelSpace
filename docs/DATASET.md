@@ -159,4 +159,11 @@ This repository does not regenerate orthorenders or source masks. It supplies
 their prepared numeric representations for the released data and describes the
 input contract for separately licensed source scenes.
 
+## Frozen VLM masks: `data/vlm_masks/`
+
+The decoded gpt-image-2 masks of all 175 corpus tiles and of the 18 benchmark B
+tiles are released as byte-for-byte copies of the archived files, with raster
+bounds, checksums and a generation record per tile. They are inputs, not labels.
+See [../data/vlm_masks/README.md](../data/vlm_masks/README.md).
+
 Dataset redistribution status is explained in [../LICENSING.md](../LICENSING.md).

@@ -73,6 +73,10 @@ the exact numerical model mask, original OSM and LLM mask PNGs, and the original
 model overlay. Original model-mask PNGs are also included where retained. See
 [the format and provenance notes](docs/DATASET.md).
 
+The frozen VLM masks used in the experiments are released for **all 175 corpus
+tiles and the 18 tiles of the second benchmark**, with a generation record per
+tile. See [data/vlm_masks/README.md](data/vlm_masks/README.md).
+
 For reference, the **original 175-tile corpus** had the following membership;
 these full-corpus counts do not describe the payload of this release:
 
@@ -137,6 +141,7 @@ data/tiles/              Prepared dense inputs; tracked in Git
 data/labeler/            Original sparse geometry and saved human labels
 data/assets/<city>/<id>/ Ortho, model mask, OSM mask, LLM mask and model overlay
 data/SAMPLES.md          Browse all 30 examples and their context files
+data/vlm_masks/          Frozen VLM masks of all 175 corpus tiles and benchmark B
 reports/                Original metrics, training metadata and export validation
 scripts/                Download, packaging and maintainer export commands
 tests/                  Input, coverage, prediction and archive integrity tests
